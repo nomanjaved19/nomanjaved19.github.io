@@ -32,10 +32,14 @@ python -m http.server 8765 --bind 127.0.0.1
 ```
 then open http://127.0.0.1:8765
 
-## Put it online (GitHub Pages, free)
-1. Create a GitHub account and a new public repo, e.g. `<username>.github.io`.
-2. Copy **only the contents of this folder** into that repo and push it. (Never push the whole career folder.)
-3. Repo → Settings → Pages → deploy from the `main` branch, root folder.
-4. The site appears at `https://<username>.github.io/` within a minute or two.
+## Publishing (live at https://nomanjaved19.github.io)
+- GitHub repo `nomanjaved19/nomanjaved19.github.io` (public, branch `main`), local copy `D:\portfolio-site`.
+  Only this folder's contents go there; the career folder has no remote and is never pushed.
+- After editing here, publish with:
+  `powershell -ExecutionPolicy Bypass -File D:\career\portfolio\publish-site.ps1 -Message "What changed"`
+  It runs the checker (stops if it fails), mirrors this folder into `D:\portfolio-site`, commits and pushes.
+  The live site updates about a minute later. `-NoPush` commits without uploading.
+- Pushing needs the GitHub sign-in (Git Credential Manager, stored after the first time). Run it from a normal
+  terminal; it can't show the sign-in from a non-interactive shell.
 
 Keep every file under 100 MB; put long videos on YouTube and use their id.
