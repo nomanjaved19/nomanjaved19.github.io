@@ -27,7 +27,7 @@ window.PROJECTS = {
       title: "District Raids",
       role: "Created the game",
       summary:
-        "A turn-based fighting game with a single-player campaign, multiplayer PvP and streamed PvP tournaments of up to 100 players, released on PC, WebGL and Android. At its peak the platform had 20K+ accounts, about 1,000 daily players and 100 playing at once, with regular players spending about $100 each.",
+        "A turn-based fighting game with a single-player campaign, multiplayer PvP and streamed PvP tournaments of up to 100 players, released on PC, WebGL and Android. At its peak the platform had 20K+ accounts, about 1,000 daily players and 100 playing at once.",
       tags: ["Unity", "Photon PUN 2", "Photon Chat", "Socket.IO", "REST", "Animancer", "WebGL", "Android"],
       result: "The platform's most-played game; alpha launch video reached 56K views.",
       youtubeId: "RMt6FSxR4KA",
@@ -85,7 +85,7 @@ window.PROJECTS = {
       title: "Hero skills system: 258 skills, 46 heroes",
       role: "Implemented every skill",
       summary:
-        "All 258 skills for 46 NFT heroes, in about 30 skill categories with 27 status effects, each with animation, VFX and sound. Delivered as AssetBundles downloaded at runtime, and working in turn-based, real-time and MMO games.",
+        "All 258 skills for 46 heroes, in about 30 skill categories with 27 status effects, each with animation, VFX and sound. Delivered as AssetBundles downloaded at runtime, and working in turn-based, real-time and MMO games.",
       tags: ["Unity", "C#", "AssetBundles", "VFX", "Animation", "Status effects", "ScriptableObjects"],
       result: "One shared skills library used across every game on the platform.",
       youtubeId: "WAMJ1BeRF-k",
@@ -187,7 +187,7 @@ window.PROJECTS = {
       id: "hangar",
       title: "Hangar",
       role: "Built it",
-      summary: "Heroes assembled from NFT body parts; players train them with new skills.",
+      summary: "Heroes assembled from body parts; players train them with new skills.",
       tags: ["Unity", "Hero skills"],
       result: "Released in the Soga City hub.",
       video: "media/hangar-loot-boxes.mp4",
